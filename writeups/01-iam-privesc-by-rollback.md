@@ -160,7 +160,7 @@ The before/after diff makes the single critical change obvious — the removal o
 
 ![Before/after policy diff](../iam_privesc_by_rollback/remediate/privescrollback_diff.jpg)
 
-A key insight for the write-up: the fix is *not* "delete version 3." Deleting
+The fix is *not* "delete version 3." Deleting
 the permissive version helps, but the durable fix is removing the ability to
 change versions at all — that closes the attack regardless of what other
 versions exist now or are created later. The Terraform representation of this
